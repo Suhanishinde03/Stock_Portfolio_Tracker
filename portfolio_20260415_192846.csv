@@ -1,0 +1,5 @@
+Ticker,Quantity,Price (USD),Total Value (USD)
+AAPL,2,180.00,360.00
+TSLA,6,250.00,1500.00
+
+TOTAL,,,1860.00
